@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Library</title>
+
+    <style>
+        *, ::before, ::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            width: 100%;
+            height: 100vh;
+
+            background-color: black;
+            color: antiquewhite;
+
+            top: 0;
+            left: 0;
+            position: relative;
+        }
+        header {
+            text-align: center;
+            padding: .5rem 0;
+            margin: .5rem auto;
+        }
+        main {
+            width: 100%;
+            height: 100%;
+        }
+        .search-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            align-items: center;
+        }
+        form {
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+            align-items: center;
+            margin: 1rem 0;
+            padding: 1rem 0;
+        }
+        @media screen and (max-width: 768px){
+            form {
+                width: 100%;
+            }
+        }
+        @media (min-width: 769px) and (max-width: 990px){
+            form {
+                width: 80%;
+            }
+        }
+
+        label {
+            font-size: 1.4rem;
+        }
+        input {
+            border: 1.5px solid black;
+            height: 2rem;
+            width: 70%;
+            border-radius: 5px;
+        }
+        input:hover, input:focus {
+            outline: 2px dotted black;
+            outline-offset: .1rem;
+        }
+
+        .list-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        .code-couleurs--content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .code-couleurs--content h2 {
+            font-size: 1.3rem;
+        }
+        .code-couleurs--list {
+            list-style-type: none;
+            font-weight: 500;
+            font-size: 1.2rem;
+        }
+        .code-couleurs--li:nth-child(1) {
+            color: cyan;
+        }
+        .code-couleurs--li:nth-child(2) {
+            color: lime;
+        }
+        .code-couleurs--li:nth-child(3) {
+            color: orangered;
+        }
+
+        .media-content--list {
+            margin: .5rem;
+            border: 1px solid antiquewhite;
+        }
+        .media-content--list ul {
+            margin: .5rem;
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .media-content--list .row .column{
+            border: 1px solid antiquewhite;
+            margin: .5rem;
+            padding: .5rem;
+            align-items: center;
+            text-align: center;
+            list-style-type: none;
+            width: 31%;
+        }
+        .media-content--list .row .column {
+            display: none;
+        }
+        @media screen and (max-width:768px) {
+            .media-content--list ul li {
+                width: 100%;
+            }
+        }
+
+        .btn-tag {
+            background-color: transparent;
+            border: none;
+            color: #fff;
+            font-weight: bold;
+        }
+        .sr-only {
+            display: flex;
+            width: 1px;
+            height: 1px;
+            color: transparent;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    
+
+<main>
+
+    <div class="search-container">
+        <form action="" id="searching">
+            <label for="search">Tapez votre recherche</label>
+            <input id="search" type="text" placeholder="" />
+        </form>
+    </div>
+
+    <div class="list-container" id="list-container">
+
+        <div class="code-couleurs--content">
+            <h2>Code couleurs</h2>
+            <ul class="code-couleurs--list">
+                <li class="code-couleurs--li">à voir</li>
+                <li class="code-couleurs--li">vu: aimer</li>
+                <li class="code-couleurs--li">vu: pas aimer</li>
+            </ul>
+        </div>
+
+        <ul id="myBtnContainer">
+            <li><button class="btn active" onclick="filterSelection('all')">Tout</button></li>
+            <li><button class="btn" onclick="filterSelection('livre')">Livre</button></li>
+            <li><button class="btn" onclick="filterSelection('film')">Film</button></li>
+            <li><button class="btn" onclick="filterSelection('serie')">Serie</button></li>
+            <li><button class="btn" onclick="filterSelection('it')">IT</button></li>
+            <li><button class="btn" onclick="filterSelection('cours')">Cours</button></li>
+        </ul>
+
+        <div class="media-content--list">
+            <ul class="row">
+
+                <li class="listss column livre">
+                    <div class="content">
+                        <img src="../img/Accueil.png" alt="Mountains" style="width:100%">
+                        <span class="book-name">La malédiction de l'ange noir Michelle Hauf</span>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                            At perspiciatis atque cum, ratione perferendis necessitatibus 
+                            facilis optio quisquam ex quam. 
+                            Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                        </p>
+                        <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                    </div>
+                </li>
+        
+                <li class="listss column film">>
+                    <div class="content">
+                        <img src="../img/Accueil.png" alt="" height="80" width="80">
+                        <span class="book-name"> La légende du royaume oublié Deborah Hale</span>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                            At perspiciatis atque cum, ratione perferendis necessitatibus 
+                            facilis optio quisquam ex quam. 
+                            Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                        </p>
+                        <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                    </div>
+                </li>
+        
+                <li class="listss column serie">
+                    <img src="../img/Accueil.png" alt="" height="80" width="80">
+                <span class="book-name">La légende du dragon Christie Golden</span>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    At perspiciatis atque cum, ratione perferendis necessitatibus 
+                    facilis optio quisquam ex quam. 
+                    Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                </p>
+                <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                </li>
+        
+                <li class="listss portfolio full-project" data-cat="full-project">
+                    <img src="../img/Accueil.png" alt="" height="80" width="80">
+                <span class="book-name">La malédiction de l'ange noir Michelle Hauf</span>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    At perspiciatis atque cum, ratione perferendis necessitatibus 
+                    facilis optio quisquam ex quam. 
+                    Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                </p>
+                <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                </li>
+        
+                <li class="listss portfolio snippet" data-cat="snippet">
+                    <img src="../img/Accueil.png" alt="" height="80" width="80">
+                <span class="book-name"> La légende du royaume oublié Deborah Hale</span>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    At perspiciatis atque cum, ratione perferendis necessitatibus 
+                    facilis optio quisquam ex quam. 
+                    Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                </p>
+                <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                </li>
+    
+                <li class="listss portfolio design" data-cat="design">
+                    <img src="../img/Accueil.png" alt="" height="80" width="80">
+                <h2 class="book-name">Terminator</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    At perspiciatis atque cum, ratione perferendis necessitatibus 
+                    facilis optio quisquam ex quam. 
+                    Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                </p>
+                <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                </li>
+    
+                <li class="listss column it">
+                    <div class="content">
+                        <img src="../img/Accueil.png" alt="" height="80" width="80">
+                        <h2 class="book-name">gladiator</h2>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                            At perspiciatis atque cum, ratione perferendis necessitatibus 
+                            facilis optio quisquam ex quam. 
+                            Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                        </p>
+                        <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                    </div>
+                </li>
+    
+                <li class="listss column it">
+                    <div class="content">
+                        <img src="../img/Accueil.png" alt="" height="80" width="80">
+                        <h2 class="book-name">Le règne du feu</h2>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                            At perspiciatis atque cum, ratione perferendis necessitatibus 
+                            facilis optio quisquam ex quam. 
+                            Reprehenderit sit praesentium voluptatum? Deleniti, sit. Quo placeat sapiente itaque.
+                        </p>
+                        <button class="btn btn-delete btn-sm">Voir la fiche complète</button>
+                    </div>
+                </li>
+    
+            </ul>
+        </div>
+    </div>
+
+</main>
+
+<footer>
+
+</footer>
+
+<!-- <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script> -->
+<script src="https://code.jquery.com/jquery-3.3.1.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/2.1.11/jquery.mixitup.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+<script src="../js/script.js"></script>
+
+<script>
+     $("button").on("click", function () {
+      $(this).parent().prev().find("button").focus();
+      $(this).parent().remove();
+  });
+</script>
+
+<script>
+filterSelection("all")
+function filterSelection(c) {
+  var x, i;
+  x = document.getElementsByClassName("column");
+  if (c == "all") c = "";
+  for (i = 0; i < x.length; i++) {
+    w3RemoveClass(x[i], "show");
+    if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
+  }
+}
+
+function w3AddClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    if (arr1.indexOf(arr2[i]) == -1) {element.className += " " + arr2[i];}
+  }
+}
+
+function w3RemoveClass(element, name) {
+  var i, arr1, arr2;
+  arr1 = element.className.split(" ");
+  arr2 = name.split(" ");
+  for (i = 0; i < arr2.length; i++) {
+    while (arr1.indexOf(arr2[i]) > -1) {
+      arr1.splice(arr1.indexOf(arr2[i]), 1);     
+    }
+  }
+  element.className = arr1.join(" ");
+}
+
+
+// Add active class to the current button (highlight it)
+var btnContainer = document.getElementById("myBtnContainer");
+var btns = btnContainer.getElementsByClassName("btn");
+for (var i = 0; i < btns.length; i++) {
+  btns[i].addEventListener("click", function(){
+    var current = document.getElementsByClassName("active");
+    current[0].className = current[0].className.replace(" active", "");
+    this.className += " active";
+  });
+}
+</script>
+
+</body>
+
+</html>

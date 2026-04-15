@@ -1,0 +1,44 @@
+.container {
+    text-align: center;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 3rem auto;
+    box-shadow: 0rem .3rem .5rem 0rem black;
+
+    .search {
+        background-color: #d6d6d6;
+        width: 100%;
+        text-align: center;
+
+        .title-h1 {
+            margin: 1.5rem 0;
+            font-size: 2.3rem;
+        }
+        h2 a {
+            margin: 1.5rem 0;
+            font-size: 2rem;
+            color: black;
+            cursor: pointer;
+
+            span {
+                color: red;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 960px) {
+    .container {
+        .search {
+            .title-h1 {
+                margin: 1.5rem 0;
+                font-size: 1.7rem;
+            }
+            h2 a {
+                font-size: 1.4rem;
+            }
+        }
+    }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <style>
+        
+    </style>
+</head>
+<!--Page d'accueil du "site"-->
+<body>
+    <div class="content"><!--conteneur de l'animation livre qui s'empile-->
+        <!--tire de présentation du site et son menu (partie commune à tout le site)-->
+        <header id="text">
+            <!--Titre avec un effet "split"-->
+            <h1 class="title split-character intro-site">Ma petite <span>Bibliothèque</span> Perso</h1>
+            <h2>Un monde <span>&hearts;</span> de livres</h2>
+
+            <nav class="link">
+                <ul>
+                    <li>
+                        <a href="index.html">Accueil</a>
+                    </li>
+                    <li>
+                        <a href="./link/mywishlist.html">Ma Liste de Souhaits</a>
+                    </li>
+                    <li>
+                        <a href="link/p-a-l.html">Ma pile à lire</a>
+                    </li>
+                    <li>
+                        <a href="link/top-dix.html">Mon top dix</a>
+                    </li>
+                    <li>
+                        <a href="link/livres-lu.html">Mes livres lu</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="stack" aria-hidden="true">
+            <div class="book"></div>
+            <div class="book"></div>  
+            <div class="book"></div>  
+            <div class="book"></div>  
+            <div class="book"></div>  
+
+            <div class="book"></div>
+            <div class="book"></div>  
+            <div class="book"></div>
+            <div class="book"></div>  
+            <div class="book"></div>
+            
+            <div class="book"></div>
+            <div class="book"></div>  
+            <div class="book"></div>
+            <div class="book"></div>  
+            <div class="book"></div>
+            <div class="book"></div>
+        </div>
+
+    </div>
+<script src="js/split-character.js"></script>  
+<script src="js/script.js"></script> 
+</body>
+</html>

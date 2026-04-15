@@ -1,0 +1,121 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  background: #141E30;
+  background: -webkit-gradient(linear, left bottom, left top, from(#243B55), to(#141E30));
+  background: linear-gradient(to top, #243B55, #141E30);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  overflow: hidden;
+}
+
+.card {
+  border-radius: 16px;
+  width: 360px;
+  height: 360px;
+  background: url("http://ekladata.com/6wfaqtiLNLjsEY9RQjA_dxcS1Mk@150x240.jpg");
+  position: relative;
+  overflow: hidden;
+  -webkit-box-shadow: 0 5px 50px rgba(0, 0, 0, 0.85);
+          box-shadow: 0 5px 50px rgba(0, 0, 0, 0.85);
+}
+
+.card:before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.92);
+}
+
+.card .img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.card .img span {
+  width: 25%;
+  height: 100%;
+  background: url(http://ekladata.com/6wfaqtiLNLjsEY9RQjA_dxcS1Mk@150x240.jpg);
+  -webkit-transition: .5s;
+  transition: .5s;
+}
+
+.card .img span:nth-child(1) {
+  background-position: 0;
+  -webkit-transition-delay: 0;
+          transition-delay: 0;
+}
+
+.card .img span:nth-child(2) {
+  background-position: 33.33333%;
+  -webkit-transition-delay: .1s;
+          transition-delay: .1s;
+}
+
+.card .img span:nth-child(3) {
+  background-position: 66.66666%;
+  -webkit-transition-delay: .2s;
+          transition-delay: .2s;
+}
+
+.card .img span:nth-child(4) {
+  background-position: 100%;
+  -webkit-transition-delay: .3s;
+          transition-delay: .3s;
+}
+
+.card:hover .img > span {
+  -webkit-transform: translateY(-100%);
+          transform: translateY(-100%);
+}
+
+.card:hover .content {
+  -webkit-transform: translateY(0%);
+          transform: translateY(0%);
+  -webkit-transition: 1s;
+  transition: 1s;
+  -webkit-transition-delay: .1s;
+          transition-delay: .1s;
+}
+
+.content {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  color: white;
+  padding: 20px 20px;
+  width: 100%;
+  height: 100%;
+  -webkit-transform: translateY(100%);
+          transform: translateY(100%);
+}
+/*# sourceMappingURL=luna-coll.css.map */
